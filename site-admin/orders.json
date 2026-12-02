@@ -28226,6 +28226,7 @@
     "socialName": "柴",
     "title": "0204 進巨小披風",
     "statusBadges": [
+      "已抵台",
       "已付訂金"
     ],
     "productAmount": 360,
@@ -28238,7 +28239,7 @@
       "packagingFee": 0
     },
     "balanceDue": 64,
-    "etaText": "待公告",
+    "etaText": "已抵台",
     "paymentMethod": "轉帳",
     "contactUrl": "https://example.com/contact",
     "note": "",
@@ -28255,6 +28256,7 @@
     "socialName": "歪歪",
     "title": "0204 進巨小披風",
     "statusBadges": [
+      "已抵台",
       "已付訂金"
     ],
     "productAmount": 360,
@@ -28267,7 +28269,7 @@
       "packagingFee": 0
     },
     "balanceDue": 64,
-    "etaText": "待公告",
+    "etaText": "已抵台",
     "paymentMethod": "轉帳",
     "contactUrl": "https://example.com/contact",
     "note": "",
@@ -28284,6 +28286,7 @@
     "socialName": "𝑊𝑖𝑠ℎ..ෆ",
     "title": "0204 進巨小披風",
     "statusBadges": [
+      "已抵台",
       "已付訂金"
     ],
     "productAmount": 360,
@@ -28296,7 +28299,7 @@
       "packagingFee": 0
     },
     "balanceDue": 64,
-    "etaText": "待公告",
+    "etaText": "已抵台",
     "paymentMethod": "轉帳",
     "contactUrl": "https://example.com/contact",
     "note": "",
@@ -28313,6 +28316,7 @@
     "socialName": "Abby❤️",
     "title": "0204 進巨小披風",
     "statusBadges": [
+      "已抵台",
       "已付訂金"
     ],
     "productAmount": 360,
@@ -28325,7 +28329,7 @@
       "packagingFee": 0
     },
     "balanceDue": 64,
-    "etaText": "待公告",
+    "etaText": "已抵台",
     "paymentMethod": "轉帳",
     "contactUrl": "https://example.com/contact",
     "note": "",
@@ -28342,6 +28346,7 @@
     "socialName": "愛咪",
     "title": "0204 進巨小披風",
     "statusBadges": [
+      "已抵台",
       "已付訂金"
     ],
     "productAmount": 360,
@@ -28354,7 +28359,7 @@
       "packagingFee": 0
     },
     "balanceDue": 64,
-    "etaText": "待公告",
+    "etaText": "已抵台",
     "paymentMethod": "轉帳",
     "contactUrl": "https://example.com/contact",
     "note": "",
@@ -28371,6 +28376,7 @@
     "socialName": "An",
     "title": "0204 進巨小披風",
     "statusBadges": [
+      "已抵台",
       "已付訂金"
     ],
     "productAmount": 1080,
@@ -28383,7 +28389,7 @@
       "packagingFee": 0
     },
     "balanceDue": 192,
-    "etaText": "待公告",
+    "etaText": "已抵台",
     "paymentMethod": "轉帳",
     "contactUrl": "https://example.com/contact",
     "note": "",
@@ -28400,6 +28406,7 @@
     "socialName": "Troy",
     "title": "0204 進巨小披風",
     "statusBadges": [
+      "已抵台",
       "已付訂金"
     ],
     "productAmount": 360,
@@ -28412,7 +28419,7 @@
       "packagingFee": 0
     },
     "balanceDue": 64,
-    "etaText": "待公告",
+    "etaText": "已抵台",
     "paymentMethod": "轉帳",
     "contactUrl": "https://example.com/contact",
     "note": "",
@@ -50294,7 +50301,7 @@
     "socialName": "Abby❤️",
     "title": "0604進巨 Earth Music聯名",
     "statusBadges": [
-      "已抵台",
+      "已出貨",
       "已付訂金"
     ],
     "productAmount": 5210,
@@ -50307,7 +50314,7 @@
       "packagingFee": 0
     },
     "balanceDue": 395,
-    "etaText": "已抵台",
+    "etaText": "已出貨",
     "paymentMethod": "轉帳",
     "contactUrl": "https://example.com/contact",
     "note": "",
