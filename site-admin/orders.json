@@ -35954,7 +35954,7 @@
     "socialName": "ゲンーガ",
     "title": "0317咒術 雨ver.",
     "statusBadges": [
-      "已抵台",
+      "已出貨",
       "已付訂金"
     ],
     "productAmount": 1155,
@@ -35967,7 +35967,7 @@
       "packagingFee": 0
     },
     "balanceDue": 60,
-    "etaText": "已抵台",
+    "etaText": "已出貨",
     "paymentMethod": "轉帳",
     "contactUrl": "https://example.com/contact",
     "note": "",
