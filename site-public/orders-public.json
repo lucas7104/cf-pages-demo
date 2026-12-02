@@ -33714,6 +33714,7 @@
     "socialName": "Jiayu",
     "title": "0317咒術 雨ver.",
     "statusBadges": [
+      "已抵台",
       "已付訂金"
     ],
     "productAmount": 530,
@@ -33726,7 +33727,7 @@
       "packagingFee": 0
     },
     "balanceDue": 35,
-    "etaText": "待公告",
+    "etaText": "已抵台",
     "paymentMethod": "轉帳",
     "contactUrl": "https://example.com/contact",
     "note": "",
@@ -33741,6 +33742,7 @@
     "socialName": "蘋果麵包",
     "title": "0317咒術 雨ver.",
     "statusBadges": [
+      "已抵台",
       "已付訂金"
     ],
     "productAmount": 465,
@@ -33753,7 +33755,7 @@
       "packagingFee": 0
     },
     "balanceDue": 36,
-    "etaText": "待公告",
+    "etaText": "已抵台",
     "paymentMethod": "轉帳",
     "contactUrl": "https://example.com/contact",
     "note": "",
@@ -33768,6 +33770,7 @@
     "socialName": "nako",
     "title": "0317咒術 雨ver.",
     "statusBadges": [
+      "已抵台",
       "已付訂金"
     ],
     "productAmount": 465,
@@ -33780,7 +33783,7 @@
       "packagingFee": 0
     },
     "balanceDue": 36,
-    "etaText": "待公告",
+    "etaText": "已抵台",
     "paymentMethod": "轉帳",
     "contactUrl": "https://example.com/contact",
     "note": "",
@@ -33795,6 +33798,7 @@
     "socialName": "ゲンーガ",
     "title": "0317咒術 雨ver.",
     "statusBadges": [
+      "已抵台",
       "已付訂金"
     ],
     "productAmount": 1155,
@@ -33807,7 +33811,7 @@
       "packagingFee": 0
     },
     "balanceDue": 60,
-    "etaText": "待公告",
+    "etaText": "已抵台",
     "paymentMethod": "轉帳",
     "contactUrl": "https://example.com/contact",
     "note": "",
@@ -33830,6 +33834,7 @@
     "socialName": "Ichika",
     "title": "0317咒術 雨ver.",
     "statusBadges": [
+      "已抵台",
       "已付訂金"
     ],
     "productAmount": 625,
@@ -33842,7 +33847,7 @@
       "packagingFee": 0
     },
     "balanceDue": 0,
-    "etaText": "待公告",
+    "etaText": "已抵台",
     "paymentMethod": "轉帳",
     "contactUrl": "https://example.com/contact",
     "note": "",
@@ -33861,6 +33866,7 @@
     "socialName": "🐟❤️",
     "title": "0317咒術 雨ver.",
     "statusBadges": [
+      "已抵台",
       "已付訂金"
     ],
     "productAmount": 1160,
@@ -33873,7 +33879,7 @@
       "packagingFee": 0
     },
     "balanceDue": 93,
-    "etaText": "待公告",
+    "etaText": "已抵台",
     "paymentMethod": "轉帳",
     "contactUrl": "https://example.com/contact",
     "note": "",
@@ -33888,6 +33894,7 @@
     "socialName": "破產的人",
     "title": "0317咒術 雨ver.",
     "statusBadges": [
+      "已抵台",
       "已付訂金"
     ],
     "productAmount": 625,
@@ -33900,7 +33907,7 @@
       "packagingFee": 0
     },
     "balanceDue": 47,
-    "etaText": "待公告",
+    "etaText": "已抵台",
     "paymentMethod": "轉帳",
     "contactUrl": "https://example.com/contact",
     "note": "",
@@ -47165,7 +47172,7 @@
     "socialName": "🍮企鵝🐧",
     "title": "0604進巨 Earth Music聯名",
     "statusBadges": [
-      "已抵台",
+      "已出貨",
       "已付訂金"
     ],
     "productAmount": 3230,
@@ -47178,7 +47185,7 @@
       "packagingFee": 0
     },
     "balanceDue": 247,
-    "etaText": "已抵台",
+    "etaText": "已出貨",
     "paymentMethod": "轉帳",
     "contactUrl": "https://example.com/contact",
     "note": "",
@@ -51488,6 +51495,7 @@
     "socialName": "ゲンーガ",
     "title": "0901進巨 graniph(討論串)",
     "statusBadges": [
+      "已出貨",
       "已付訂金"
     ],
     "productAmount": 960,
@@ -51500,7 +51508,7 @@
       "packagingFee": 0
     },
     "balanceDue": 36,
-    "etaText": "待公告",
+    "etaText": "已出貨",
     "paymentMethod": "轉帳",
     "contactUrl": "https://example.com/contact",
     "note": "",
