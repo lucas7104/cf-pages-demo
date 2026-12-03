@@ -55347,7 +55347,6 @@
     "socialName": "Freiii",
     "title": "0901進巨 graniph(討論串)",
     "statusBadges": [
-      "已抵台",
       "已付訂金"
     ],
     "productAmount": 3045,
@@ -55360,7 +55359,7 @@
       "packagingFee": 0
     },
     "balanceDue": 203,
-    "etaText": "已抵台",
+    "etaText": "部分出貨",
     "paymentMethod": "轉帳",
     "contactUrl": "https://example.com/contact",
     "note": "10-11月二補收175",
