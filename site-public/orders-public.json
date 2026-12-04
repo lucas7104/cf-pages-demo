@@ -35551,7 +35551,7 @@
     "socialName": "小呱",
     "title": "0323咒術 JUMP情緒立牌再受注",
     "statusBadges": [
-      "已抵台",
+      "已出貨",
       "已付訂金"
     ],
     "productAmount": 1350,
@@ -35564,7 +35564,7 @@
       "packagingFee": 0
     },
     "balanceDue": 140,
-    "etaText": "已抵台",
+    "etaText": "已出貨",
     "paymentMethod": "轉帳",
     "contactUrl": "https://example.com/contact",
     "note": "",
@@ -43780,6 +43780,7 @@
     "socialName": "Kaho",
     "title": "0425咒術 五條悟、伏黑惠生日紀念圖周邊",
     "statusBadges": [
+      "已抵台",
       "已付訂金"
     ],
     "productAmount": 590,
@@ -43792,7 +43793,7 @@
       "packagingFee": 0
     },
     "balanceDue": 65,
-    "etaText": "待公告",
+    "etaText": "已抵台",
     "paymentMethod": "轉帳",
     "contactUrl": "https://example.com/contact",
     "note": "",
@@ -43811,6 +43812,7 @@
     "socialName": "小呱",
     "title": "0425咒術 五條悟、伏黑惠生日紀念圖周邊",
     "statusBadges": [
+      "已出貨",
       "已付訂金"
     ],
     "productAmount": 380,
@@ -43823,7 +43825,7 @@
       "packagingFee": 0
     },
     "balanceDue": 71,
-    "etaText": "待公告",
+    "etaText": "已出貨",
     "paymentMethod": "轉帳",
     "contactUrl": "https://example.com/contact",
     "note": "",
@@ -43842,6 +43844,7 @@
     "socialName": "季",
     "title": "0425咒術 五條悟、伏黑惠生日紀念圖周邊",
     "statusBadges": [
+      "已抵台",
       "已付訂金"
     ],
     "productAmount": 1625,
@@ -43854,7 +43857,7 @@
       "packagingFee": 0
     },
     "balanceDue": 167,
-    "etaText": "待公告",
+    "etaText": "已抵台",
     "paymentMethod": "轉帳",
     "contactUrl": "https://example.com/contact",
     "note": "",
