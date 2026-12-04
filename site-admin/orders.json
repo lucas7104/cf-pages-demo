@@ -55033,6 +55033,7 @@
     "socialName": "UZ213ZU 速速咩",
     "title": "0901進巨 graniph(討論串)",
     "statusBadges": [
+      "已出貨",
       "已付訂金"
     ],
     "productAmount": 4495,
@@ -55045,7 +55046,7 @@
       "packagingFee": 0
     },
     "balanceDue": 0,
-    "etaText": "待公告",
+    "etaText": "已出貨",
     "paymentMethod": "轉帳",
     "contactUrl": "https://example.com/contact",
     "note": "",
