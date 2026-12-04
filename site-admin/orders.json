@@ -52512,6 +52512,182 @@
     "sourceMonth": "2026-08"
   },
   {
+    "socialName": "nako",
+    "title": "0812咒術 五週年文化祭",
+    "statusBadges": [
+      "已抵台",
+      "已付訂金"
+    ],
+    "productAmount": 1320,
+    "depositPaid": 1320,
+    "secondPayment": 74,
+    "secondPaymentBreakdown": {
+      "domesticShipping": 0,
+      "internationalShipping": 54,
+      "cardFee": 20,
+      "packagingFee": 0
+    },
+    "balanceDue": 74,
+    "etaText": "已抵台",
+    "paymentMethod": "轉帳",
+    "contactUrl": "https://example.com/contact",
+    "note": "",
+    "items": [
+      {
+        "name": "吊飾 (五條)",
+        "qty": 1
+      },
+      {
+        "name": "吊飾 (夏油)",
+        "qty": 1
+      },
+      {
+        "name": "立牌 (五條)",
+        "qty": 1
+      },
+      {
+        "name": "立牌 (夏油)",
+        "qty": 1
+      }
+    ],
+    "sourceSheet": "★0812咒術 五週年文化祭",
+    "sourceMonth": "2026-08"
+  },
+  {
+    "socialName": "君",
+    "title": "0812咒術 五週年文化祭",
+    "statusBadges": [
+      "已抵台"
+    ],
+    "productAmount": 480,
+    "depositPaid": 0,
+    "secondPayment": 27,
+    "secondPaymentBreakdown": {
+      "domesticShipping": 0,
+      "internationalShipping": 20,
+      "cardFee": 7,
+      "packagingFee": 0
+    },
+    "balanceDue": 507,
+    "etaText": "已抵台",
+    "paymentMethod": "未填",
+    "contactUrl": "https://example.com/contact",
+    "note": "",
+    "items": [
+      {
+        "name": "立牌 (五條)",
+        "qty": 1
+      }
+    ],
+    "sourceSheet": "★0812咒術 五週年文化祭",
+    "sourceMonth": "2026-08"
+  },
+  {
+    "socialName": "satoruiwishuhappy",
+    "title": "0812咒術 五週年文化祭",
+    "statusBadges": [
+      "已出貨",
+      "已付訂金"
+    ],
+    "productAmount": 660,
+    "depositPaid": 660,
+    "secondPayment": 37,
+    "secondPaymentBreakdown": {
+      "domesticShipping": 0,
+      "internationalShipping": 27,
+      "cardFee": 10,
+      "packagingFee": 0
+    },
+    "balanceDue": 37,
+    "etaText": "已出貨",
+    "paymentMethod": "轉帳",
+    "contactUrl": "https://example.com/contact",
+    "note": "",
+    "items": [
+      {
+        "name": "吊飾 (五條)",
+        "qty": 1
+      },
+      {
+        "name": "立牌 (五條)",
+        "qty": 1
+      }
+    ],
+    "sourceSheet": "★0812咒術 五週年文化祭",
+    "sourceMonth": "2026-08"
+  },
+  {
+    "socialName": "寶",
+    "title": "0812咒術 五週年文化祭",
+    "statusBadges": [
+      "已抵台"
+    ],
+    "productAmount": 1175,
+    "depositPaid": 0,
+    "secondPayment": 58,
+    "secondPaymentBreakdown": {
+      "domesticShipping": 0,
+      "internationalShipping": 40,
+      "cardFee": 18,
+      "packagingFee": 0
+    },
+    "balanceDue": 1233,
+    "etaText": "已抵台",
+    "paymentMethod": "未填",
+    "contactUrl": "https://example.com/contact",
+    "note": "",
+    "items": [
+      {
+        "name": "吊飾 (夏油)",
+        "qty": 1
+      },
+      {
+        "name": "立牌 (夏油)",
+        "qty": 1
+      },
+      {
+        "name": "串珠吊飾 (夏油)",
+        "qty": 1
+      },
+      {
+        "name": "A4資料夾 (夏油)",
+        "qty": 1
+      }
+    ],
+    "sourceSheet": "★0812咒術 五週年文化祭",
+    "sourceMonth": "2026-08"
+  },
+  {
+    "socialName": "季",
+    "title": "0812咒術 五週年文化祭",
+    "statusBadges": [
+      "已抵台",
+      "已付訂金"
+    ],
+    "productAmount": 715,
+    "depositPaid": 1115,
+    "secondPayment": 20,
+    "secondPaymentBreakdown": {
+      "domesticShipping": 0,
+      "internationalShipping": 10,
+      "cardFee": 10,
+      "packagingFee": 0
+    },
+    "balanceDue": 0,
+    "etaText": "已抵台",
+    "paymentMethod": "轉帳",
+    "contactUrl": "https://example.com/contact",
+    "note": "",
+    "items": [
+      {
+        "name": "燙金透卡抱盒",
+        "qty": 1
+      }
+    ],
+    "sourceSheet": "★0812咒術 五週年文化祭",
+    "sourceMonth": "2026-08"
+  },
+  {
     "socialName": "lpp_ss",
     "title": "0812咒術 幻影夜行2.5週年",
     "statusBadges": [
@@ -52759,175 +52935,6 @@
       }
     ],
     "sourceSheet": "0812鬼滅 Jump個人池立牌盲抽",
-    "sourceMonth": "2026-08"
-  },
-  {
-    "socialName": "nako",
-    "title": "0812進巨 五週年文化祭",
-    "statusBadges": [
-      "已付訂金"
-    ],
-    "productAmount": 1320,
-    "depositPaid": 1320,
-    "secondPayment": 74,
-    "secondPaymentBreakdown": {
-      "domesticShipping": 0,
-      "internationalShipping": 54,
-      "cardFee": 20,
-      "packagingFee": 0
-    },
-    "balanceDue": 74,
-    "etaText": "待公告",
-    "paymentMethod": "轉帳",
-    "contactUrl": "https://example.com/contact",
-    "note": "",
-    "items": [
-      {
-        "name": "吊飾 (五條)",
-        "qty": 1
-      },
-      {
-        "name": "吊飾 (夏油)",
-        "qty": 1
-      },
-      {
-        "name": "立牌 (五條)",
-        "qty": 1
-      },
-      {
-        "name": "立牌 (夏油)",
-        "qty": 1
-      }
-    ],
-    "sourceSheet": "★0812進巨 五週年文化祭",
-    "sourceMonth": "2026-08"
-  },
-  {
-    "socialName": "君",
-    "title": "0812進巨 五週年文化祭",
-    "statusBadges": [],
-    "productAmount": 480,
-    "depositPaid": 0,
-    "secondPayment": 27,
-    "secondPaymentBreakdown": {
-      "domesticShipping": 0,
-      "internationalShipping": 20,
-      "cardFee": 7,
-      "packagingFee": 0
-    },
-    "balanceDue": 507,
-    "etaText": "待公告",
-    "paymentMethod": "未填",
-    "contactUrl": "https://example.com/contact",
-    "note": "",
-    "items": [
-      {
-        "name": "立牌 (五條)",
-        "qty": 1
-      }
-    ],
-    "sourceSheet": "★0812進巨 五週年文化祭",
-    "sourceMonth": "2026-08"
-  },
-  {
-    "socialName": "satoruiwishuhappy",
-    "title": "0812進巨 五週年文化祭",
-    "statusBadges": [
-      "已付訂金"
-    ],
-    "productAmount": 660,
-    "depositPaid": 660,
-    "secondPayment": 37,
-    "secondPaymentBreakdown": {
-      "domesticShipping": 0,
-      "internationalShipping": 27,
-      "cardFee": 10,
-      "packagingFee": 0
-    },
-    "balanceDue": 37,
-    "etaText": "待公告",
-    "paymentMethod": "轉帳",
-    "contactUrl": "https://example.com/contact",
-    "note": "",
-    "items": [
-      {
-        "name": "吊飾 (五條)",
-        "qty": 1
-      },
-      {
-        "name": "立牌 (五條)",
-        "qty": 1
-      }
-    ],
-    "sourceSheet": "★0812進巨 五週年文化祭",
-    "sourceMonth": "2026-08"
-  },
-  {
-    "socialName": "寶",
-    "title": "0812進巨 五週年文化祭",
-    "statusBadges": [],
-    "productAmount": 1175,
-    "depositPaid": 0,
-    "secondPayment": 58,
-    "secondPaymentBreakdown": {
-      "domesticShipping": 0,
-      "internationalShipping": 40,
-      "cardFee": 18,
-      "packagingFee": 0
-    },
-    "balanceDue": 1233,
-    "etaText": "待公告",
-    "paymentMethod": "未填",
-    "contactUrl": "https://example.com/contact",
-    "note": "",
-    "items": [
-      {
-        "name": "吊飾 (夏油)",
-        "qty": 1
-      },
-      {
-        "name": "立牌 (夏油)",
-        "qty": 1
-      },
-      {
-        "name": "串珠吊飾 (夏油)",
-        "qty": 1
-      },
-      {
-        "name": "A4資料夾 (夏油)",
-        "qty": 1
-      }
-    ],
-    "sourceSheet": "★0812進巨 五週年文化祭",
-    "sourceMonth": "2026-08"
-  },
-  {
-    "socialName": "季",
-    "title": "0812進巨 五週年文化祭",
-    "statusBadges": [
-      "已付訂金"
-    ],
-    "productAmount": 715,
-    "depositPaid": 1115,
-    "secondPayment": 20,
-    "secondPaymentBreakdown": {
-      "domesticShipping": 0,
-      "internationalShipping": 10,
-      "cardFee": 10,
-      "packagingFee": 0
-    },
-    "balanceDue": 0,
-    "etaText": "待公告",
-    "paymentMethod": "轉帳",
-    "contactUrl": "https://example.com/contact",
-    "note": "",
-    "items": [
-      {
-        "name": "燙金透卡抱盒",
-        "qty": 1
-      }
-    ],
-    "sourceSheet": "★0812進巨 五週年文化祭",
     "sourceMonth": "2026-08"
   },
   {
