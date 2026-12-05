@@ -17945,14 +17945,14 @@
     ],
     "productAmount": 1320,
     "depositPaid": 0,
-    "secondPayment": 0,
+    "secondPayment": 56,
     "secondPaymentBreakdown": {
       "domesticShipping": 0,
-      "internationalShipping": 0,
-      "cardFee": 0,
+      "internationalShipping": 38,
+      "cardFee": 18,
       "packagingFee": 0
     },
-    "balanceDue": 1320,
+    "balanceDue": 1376,
     "etaText": "已抵台",
     "paymentMethod": "未填",
     "contactUrl": "https://example.com/contact",
