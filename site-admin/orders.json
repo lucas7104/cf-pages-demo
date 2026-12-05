@@ -3904,7 +3904,7 @@
     "socialName": "管芸生",
     "title": "1023 進巨Amnibus(冬日、戰損、東武)",
     "statusBadges": [
-      "已抵台",
+      "已出貨",
       "已付訂金"
     ],
     "productAmount": 2090,
@@ -3917,7 +3917,7 @@
       "packagingFee": 0
     },
     "balanceDue": 192,
-    "etaText": "已抵台",
+    "etaText": "已出貨",
     "paymentMethod": "轉帳",
     "contactUrl": "https://example.com/contact",
     "note": "",
