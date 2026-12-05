@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T18:01:37.106Z",
+  "generatedAt": "2026-12-05T18:11:36.607Z",
   "note": "VIP 不含台北動漫節資料",
   "sections": {
     "root": {
@@ -16,7 +16,7 @@
         },
         {
           "name": "TYT",
-          "amount": 57529
+          "amount": 59314
         },
         {
           "name": "君",
@@ -66,20 +66,20 @@
           "amount": 25895
         },
         {
+          "name": "TYT",
+          "amount": 23870
+        },
+        {
           "name": "瑞斯",
           "amount": 22235
         },
         {
-          "name": "TYT",
-          "amount": 22085
+          "name": "GU搭",
+          "amount": 19793
         },
         {
           "name": "Vivian_lai372",
           "amount": 18925
-        },
-        {
-          "name": "GU搭",
-          "amount": 18209
         },
         {
           "name": "cc",
@@ -174,7 +174,11 @@
         },
         {
           "name": "GU搭",
-          "amount": 7754
+          "amount": 9338
+        },
+        {
+          "name": "TYT",
+          "amount": 8225
         },
         {
           "name": "Abby❤️",
@@ -185,10 +189,6 @@
           "amount": 6550
         },
         {
-          "name": "TYT",
-          "amount": 6440
-        },
-        {
           "name": "涓",
           "amount": 6150
         },
@@ -197,11 +197,11 @@
           "amount": 5750
         },
         {
-          "name": "小咪",
-          "amount": 5450
+          "name": "piao",
+          "amount": 5480
         },
         {
-          "name": "我逃兵",
+          "name": "小咪",
           "amount": 5450
         }
       ]
