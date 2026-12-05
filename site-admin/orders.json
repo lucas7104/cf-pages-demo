@@ -7373,7 +7373,7 @@
     },
     "balanceDue": 181,
     "etaText": "已抵台",
-    "paymentMethod": "轉帳",
+    "paymentMethod": "未填",
     "contactUrl": "https://example.com/contact",
     "note": "",
     "items": [
@@ -13049,7 +13049,7 @@
     },
     "balanceDue": 100,
     "etaText": "待公告",
-    "paymentMethod": "轉帳",
+    "paymentMethod": "未填",
     "contactUrl": "https://example.com/contact",
     "note": "",
     "items": [
