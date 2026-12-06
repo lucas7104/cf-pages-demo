@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T16:21:14.127Z",
+  "generatedAt": "2026-12-06T16:31:07.259Z",
   "note": "VIP 不含台北動漫節資料",
   "sections": {
     "root": {
@@ -20,35 +20,35 @@
         },
         {
           "name": "君",
-          "amount": 50895
+          "amount": 51835
+        },
+        {
+          "name": "芭樂",
+          "amount": 51795
+        },
+        {
+          "name": "瑞斯",
+          "amount": 50870
         },
         {
           "name": "季",
           "amount": 48969
         },
         {
-          "name": "芭樂",
-          "amount": 48385
-        },
-        {
-          "name": "瑞斯",
-          "amount": 47680
+          "name": "lpp_ss",
+          "amount": 41750
         },
         {
           "name": "nako",
-          "amount": 38462
-        },
-        {
-          "name": "lpp_ss",
-          "amount": 37140
+          "amount": 39722
         },
         {
           "name": "高八毛",
-          "amount": 36920
+          "amount": 37190
         },
         {
-          "name": "涓",
-          "amount": 34460
+          "name": "cc",
+          "amount": 35220
         }
       ]
     },
@@ -63,11 +63,15 @@
       "topTen": [
         {
           "name": "vivian_lai372",
-          "amount": 25895
+          "amount": 26430
         },
         {
           "name": "瑞斯",
-          "amount": 22235
+          "amount": 25425
+        },
+        {
+          "name": "cc",
+          "amount": 22520
         },
         {
           "name": "TYT",
@@ -78,28 +82,24 @@
           "amount": 18925
         },
         {
+          "name": "每天都想退休",
+          "amount": 18245
+        },
+        {
           "name": "GU搭",
           "amount": 18209
         },
         {
-          "name": "cc",
-          "amount": 17600
+          "name": "芭樂",
+          "amount": 17955
         },
         {
           "name": "Feiiii",
           "amount": 17055
         },
         {
-          "name": "每天都想退休",
-          "amount": 16715
-        },
-        {
-          "name": "Eilish",
-          "amount": 15845
-        },
-        {
-          "name": "絈",
-          "amount": 15150
+          "name": "lpp_ss",
+          "amount": 15875
         }
       ]
     },
@@ -213,43 +213,43 @@
       "topTen": [
         {
           "name": "cc",
-          "amount": 10990
+          "amount": 15910
         },
         {
           "name": "瑞斯",
-          "amount": 10405
+          "amount": 13595
         },
         {
           "name": "lpp_ss",
-          "amount": 8600
+          "amount": 13210
+        },
+        {
+          "name": "每天都想退休",
+          "amount": 8645
+        },
+        {
+          "name": "又双叒",
+          "amount": 8350
+        },
+        {
+          "name": "Saki蒼",
+          "amount": 8130
+        },
+        {
+          "name": "R",
+          "amount": 8110
         },
         {
           "name": "GU搭",
           "amount": 7650
         },
         {
-          "name": "每天都想退休",
-          "amount": 7115
+          "name": "芭樂",
+          "amount": 7545
         },
         {
-          "name": "絈",
-          "amount": 6405
-        },
-        {
-          "name": "華",
-          "amount": 5490
-        },
-        {
-          "name": "又双叒",
-          "amount": 4940
-        },
-        {
-          "name": "Saki蒼",
-          "amount": 4940
-        },
-        {
-          "name": "R",
-          "amount": 4380
+          "name": "江蘇菲",
+          "amount": 7375
         }
       ]
     },
