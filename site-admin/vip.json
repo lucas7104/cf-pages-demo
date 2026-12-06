@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T13:21:06.744Z",
+  "generatedAt": "2026-12-06T13:31:09.849Z",
   "note": "VIP 不含台北動漫節資料",
   "sections": {
     "root": {
@@ -86,10 +86,6 @@
           "amount": 17600
         },
         {
-          "name": "絈",
-          "amount": 17435
-        },
-        {
           "name": "Feiiii",
           "amount": 17055
         },
@@ -100,6 +96,10 @@
         {
           "name": "Eilish",
           "amount": 15845
+        },
+        {
+          "name": "絈",
+          "amount": 15150
         }
       ]
     },
@@ -220,10 +220,6 @@
           "amount": 10405
         },
         {
-          "name": "絈",
-          "amount": 8690
-        },
-        {
           "name": "lpp_ss",
           "amount": 8600
         },
@@ -234,6 +230,10 @@
         {
           "name": "每天都想退休",
           "amount": 7115
+        },
+        {
+          "name": "絈",
+          "amount": 6405
         },
         {
           "name": "華",
