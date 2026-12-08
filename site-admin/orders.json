@@ -30621,6 +30621,7 @@
     "socialName": "瑞斯",
     "title": "0204鏈鋸人 情緒系列場景立牌",
     "statusBadges": [
+      "已抵台",
       "已付訂金"
     ],
     "productAmount": 2200,
@@ -30633,7 +30634,7 @@
       "packagingFee": 0
     },
     "balanceDue": 283,
-    "etaText": "待公告",
+    "etaText": "已抵台",
     "paymentMethod": "轉帳",
     "contactUrl": "https://example.com/contact",
     "note": "",
@@ -30650,6 +30651,7 @@
     "socialName": "TYT",
     "title": "0207 庫洛魔法使 按摩器",
     "statusBadges": [
+      "已抵台",
       "已付訂金"
     ],
     "productAmount": 960,
@@ -30662,7 +30664,7 @@
       "packagingFee": 0
     },
     "balanceDue": 71,
-    "etaText": "待公告",
+    "etaText": "已抵台",
     "paymentMethod": "轉帳",
     "contactUrl": "https://example.com/contact",
     "note": "",
@@ -30679,6 +30681,7 @@
     "socialName": "鈺",
     "title": "0207 庫洛魔法使 按摩器",
     "statusBadges": [
+      "已抵台",
       "已付訂金"
     ],
     "productAmount": 480,
@@ -30691,7 +30694,7 @@
       "packagingFee": 0
     },
     "balanceDue": 39,
-    "etaText": "待公告",
+    "etaText": "已抵台",
     "paymentMethod": "轉帳",
     "contactUrl": "https://example.com/contact",
     "note": "",
@@ -30708,6 +30711,7 @@
     "socialName": "豬子",
     "title": "0207 鬼滅 掌中時透",
     "statusBadges": [
+      "已抵台",
       "已付訂金"
     ],
     "productAmount": 3420,
@@ -30720,7 +30724,7 @@
       "packagingFee": 0
     },
     "balanceDue": 264,
-    "etaText": "待公告",
+    "etaText": "已抵台",
     "paymentMethod": "轉帳",
     "contactUrl": "https://example.com/contact",
     "note": "",
@@ -30737,6 +30741,7 @@
     "socialName": "涓",
     "title": "0207 鬼滅 掌中時透",
     "statusBadges": [
+      "已抵台",
       "已付訂金"
     ],
     "productAmount": 1710,
@@ -30749,7 +30754,7 @@
       "packagingFee": 0
     },
     "balanceDue": 132,
-    "etaText": "待公告",
+    "etaText": "已抵台",
     "paymentMethod": "轉帳",
     "contactUrl": "https://example.com/contact",
     "note": "",
