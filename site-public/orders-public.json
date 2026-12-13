@@ -52957,59 +52957,10 @@
     ]
   },
   {
-    "socialName": "涓",
-    "title": "0824進巨 韓國SPAO聯名 第二彈",
-    "statusBadges": [],
-    "productAmount": 0,
-    "depositPaid": 0,
-    "secondPayment": 0,
-    "secondPaymentBreakdown": {
-      "domesticShipping": 0,
-      "internationalShipping": 0,
-      "cardFee": 0,
-      "packagingFee": 0
-    },
-    "balanceDue": 0,
-    "etaText": "待公告",
-    "paymentMethod": "未填",
-    "contactUrl": "https://example.com/contact",
-    "note": "",
-    "items": [
-      {
-        "name": "黑色防風外套 (S)",
-        "qty": 1
-      }
-    ]
-  },
-  {
-    "socialName": "容",
-    "title": "0824進巨 韓國SPAO聯名 第二彈",
-    "statusBadges": [],
-    "productAmount": 0,
-    "depositPaid": 0,
-    "secondPayment": 0,
-    "secondPaymentBreakdown": {
-      "domesticShipping": 0,
-      "internationalShipping": 0,
-      "cardFee": 0,
-      "packagingFee": 0
-    },
-    "balanceDue": 0,
-    "etaText": "待公告",
-    "paymentMethod": "未填",
-    "contactUrl": "https://example.com/contact",
-    "note": "",
-    "items": [
-      {
-        "name": "黑色防風外套 (L)",
-        "qty": 2
-      }
-    ]
-  },
-  {
     "socialName": "LWQ",
     "title": "0824進巨 韓國SPAO聯名 第二彈",
     "statusBadges": [
+      "已抵台",
       "已付訂金"
     ],
     "productAmount": 1080,
@@ -53022,42 +52973,13 @@
       "packagingFee": 0
     },
     "balanceDue": 123,
-    "etaText": "待公告",
+    "etaText": "已抵台",
     "paymentMethod": "轉帳",
     "contactUrl": "https://example.com/contact",
     "note": "",
     "items": [
       {
-        "name": "黑色防風外套 (L)",
-        "qty": 1
-      },
-      {
         "name": "里維睡衣 (XL)",
-        "qty": 1
-      }
-    ]
-  },
-  {
-    "socialName": "鬆餅",
-    "title": "0824進巨 韓國SPAO聯名 第二彈",
-    "statusBadges": [],
-    "productAmount": 0,
-    "depositPaid": 0,
-    "secondPayment": 0,
-    "secondPaymentBreakdown": {
-      "domesticShipping": 0,
-      "internationalShipping": 0,
-      "cardFee": 0,
-      "packagingFee": 0
-    },
-    "balanceDue": 0,
-    "etaText": "待公告",
-    "paymentMethod": "未填",
-    "contactUrl": "https://example.com/contact",
-    "note": "",
-    "items": [
-      {
-        "name": "黑色防風外套 (S)",
         "qty": 1
       }
     ]
@@ -53066,6 +52988,7 @@
     "socialName": "Lure",
     "title": "0824進巨 韓國SPAO聯名 第二彈",
     "statusBadges": [
+      "已抵台",
       "已付訂金"
     ],
     "productAmount": 2490,
@@ -53078,7 +53001,7 @@
       "packagingFee": 0
     },
     "balanceDue": 198,
-    "etaText": "待公告",
+    "etaText": "已抵台",
     "paymentMethod": "轉帳",
     "contactUrl": "https://example.com/contact",
     "note": "",
@@ -53093,6 +53016,7 @@
     "socialName": "3557",
     "title": "0824進巨 韓國SPAO聯名 第二彈",
     "statusBadges": [
+      "已抵台",
       "已付訂金"
     ],
     "productAmount": 790,
@@ -53105,7 +53029,7 @@
       "packagingFee": 0
     },
     "balanceDue": 47,
-    "etaText": "待公告",
+    "etaText": "已抵台",
     "paymentMethod": "轉帳",
     "contactUrl": "https://example.com/contact",
     "note": "",
@@ -53120,6 +53044,7 @@
     "socialName": "An",
     "title": "0824進巨 韓國SPAO聯名 第二彈",
     "statusBadges": [
+      "已抵台",
       "已付訂金"
     ],
     "productAmount": 3570,
@@ -53132,7 +53057,7 @@
       "packagingFee": 0
     },
     "balanceDue": 327,
-    "etaText": "待公告",
+    "etaText": "已抵台",
     "paymentMethod": "轉帳",
     "contactUrl": "https://example.com/contact",
     "note": "",
