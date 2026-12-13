@@ -52030,6 +52030,7 @@
     "socialName": "婷婷",
     "title": "0603進巨 日本郵便局聯名",
     "statusBadges": [
+      "已抵台",
       "已付訂金"
     ],
     "productAmount": 1635,
@@ -52042,7 +52043,7 @@
       "packagingFee": 0
     },
     "balanceDue": 116,
-    "etaText": "待公告",
+    "etaText": "已抵台",
     "paymentMethod": "轉帳",
     "contactUrl": "https://example.com/contact",
     "note": "",
@@ -52059,6 +52060,7 @@
     "socialName": "pp",
     "title": "0603進巨 日本郵便局聯名",
     "statusBadges": [
+      "已抵台",
       "已付訂金"
     ],
     "productAmount": 1155,
@@ -52071,7 +52073,7 @@
       "packagingFee": 0
     },
     "balanceDue": 75,
-    "etaText": "待公告",
+    "etaText": "已抵台",
     "paymentMethod": "轉帳",
     "contactUrl": "https://example.com/contact",
     "note": "",
@@ -52088,6 +52090,7 @@
     "socialName": "lpp_ss",
     "title": "0603進巨 日本郵便局聯名",
     "statusBadges": [
+      "已抵台",
       "已付訂金"
     ],
     "productAmount": 1635,
@@ -52100,7 +52103,7 @@
       "packagingFee": 0
     },
     "balanceDue": 116,
-    "etaText": "待公告",
+    "etaText": "已抵台",
     "paymentMethod": "轉帳",
     "contactUrl": "https://example.com/contact",
     "note": "",
@@ -52117,6 +52120,7 @@
     "socialName": "影子",
     "title": "0603進巨 日本郵便局聯名",
     "statusBadges": [
+      "已出貨",
       "已付訂金"
     ],
     "productAmount": 4710,
@@ -52129,7 +52133,7 @@
       "packagingFee": 0
     },
     "balanceDue": 316,
-    "etaText": "待公告",
+    "etaText": "已出貨",
     "paymentMethod": "轉帳",
     "contactUrl": "https://example.com/contact",
     "note": "",
@@ -52150,6 +52154,7 @@
     "socialName": "TYT",
     "title": "0603進巨 日本郵便局聯名",
     "statusBadges": [
+      "已抵台",
       "已付訂金"
     ],
     "productAmount": 1635,
@@ -52162,7 +52167,7 @@
       "packagingFee": 0
     },
     "balanceDue": 116,
-    "etaText": "待公告",
+    "etaText": "已抵台",
     "paymentMethod": "轉帳",
     "contactUrl": "https://example.com/contact",
     "note": "",
