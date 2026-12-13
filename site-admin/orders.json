@@ -48343,6 +48343,7 @@
     "socialName": "DABU",
     "title": "0423進巨 TAPIOCA-2",
     "statusBadges": [
+      "已抵台",
       "已付訂金"
     ],
     "productAmount": 3280,
@@ -48355,7 +48356,7 @@
       "packagingFee": 0
     },
     "balanceDue": 152,
-    "etaText": "待公告",
+    "etaText": "已抵台",
     "paymentMethod": "轉帳",
     "contactUrl": "https://example.com/contact",
     "note": "",
@@ -48380,6 +48381,7 @@
     "socialName": "A-Joe",
     "title": "0423進巨 TAPIOCA-2",
     "statusBadges": [
+      "已出貨",
       "已付訂金"
     ],
     "productAmount": 1060,
@@ -48392,7 +48394,7 @@
       "packagingFee": 0
     },
     "balanceDue": 38,
-    "etaText": "待公告",
+    "etaText": "已出貨",
     "paymentMethod": "轉帳",
     "contactUrl": "https://example.com/contact",
     "note": "",
@@ -48413,6 +48415,7 @@
     "socialName": "kaia",
     "title": "0423進巨 TAPIOCA-2",
     "statusBadges": [
+      "已抵台",
       "已付訂金"
     ],
     "productAmount": 530,
@@ -48425,7 +48428,7 @@
       "packagingFee": 0
     },
     "balanceDue": 19,
-    "etaText": "待公告",
+    "etaText": "已抵台",
     "paymentMethod": "轉帳",
     "contactUrl": "https://example.com/contact",
     "note": "",
@@ -48442,6 +48445,7 @@
     "socialName": "Hoh",
     "title": "0423進巨 TAPIOCA-2",
     "statusBadges": [
+      "已抵台",
       "已付訂金"
     ],
     "productAmount": 530,
@@ -48454,7 +48458,7 @@
       "packagingFee": 0
     },
     "balanceDue": 19,
-    "etaText": "待公告",
+    "etaText": "已抵台",
     "paymentMethod": "轉帳",
     "contactUrl": "https://example.com/contact",
     "note": "",
@@ -48471,6 +48475,7 @@
     "socialName": "ccc",
     "title": "0423進巨 TAPIOCA-2",
     "statusBadges": [
+      "已抵台",
       "已付訂金"
     ],
     "productAmount": 530,
@@ -48483,7 +48488,7 @@
       "packagingFee": 0
     },
     "balanceDue": 19,
-    "etaText": "待公告",
+    "etaText": "已抵台",
     "paymentMethod": "轉帳",
     "contactUrl": "https://example.com/contact",
     "note": "",
@@ -48500,6 +48505,7 @@
     "socialName": "小咪",
     "title": "0423進巨 TAPIOCA-2",
     "statusBadges": [
+      "已抵台",
       "已付訂金"
     ],
     "productAmount": 400,
@@ -48512,7 +48518,7 @@
       "packagingFee": 0
     },
     "balanceDue": 16,
-    "etaText": "待公告",
+    "etaText": "已抵台",
     "paymentMethod": "轉帳",
     "contactUrl": "https://example.com/contact",
     "note": "",
@@ -48529,6 +48535,7 @@
     "socialName": "RY",
     "title": "0423進巨 TAPIOCA-2",
     "statusBadges": [
+      "已抵台",
       "已付訂金"
     ],
     "productAmount": 1850,
@@ -48541,7 +48548,7 @@
       "packagingFee": 0
     },
     "balanceDue": 77,
-    "etaText": "待公告",
+    "etaText": "已抵台",
     "paymentMethod": "無卡",
     "contactUrl": "https://example.com/contact",
     "note": "",
@@ -48558,6 +48565,7 @@
     "socialName": "lpp_ss",
     "title": "0423進巨 TAPIOCA-2",
     "statusBadges": [
+      "已抵台",
       "已付訂金"
     ],
     "productAmount": 2390,
@@ -48570,7 +48578,7 @@
       "packagingFee": 0
     },
     "balanceDue": 92,
-    "etaText": "待公告",
+    "etaText": "已抵台",
     "paymentMethod": "轉帳",
     "contactUrl": "https://example.com/contact",
     "note": "",
@@ -48603,6 +48611,7 @@
     "socialName": "Huang",
     "title": "0423進巨 TAPIOCA-2",
     "statusBadges": [
+      "已抵台",
       "已付訂金"
     ],
     "productAmount": 265,
@@ -48615,7 +48624,7 @@
       "packagingFee": 0
     },
     "balanceDue": 11,
-    "etaText": "待公告",
+    "etaText": "已抵台",
     "paymentMethod": "轉帳",
     "contactUrl": "https://example.com/contact",
     "note": "",
@@ -52625,7 +52634,7 @@
     "socialName": "aurora",
     "title": "0604進巨 Earth Music聯名",
     "statusBadges": [
-      "已抵台",
+      "已出貨",
       "已付訂金"
     ],
     "productAmount": 2915,
@@ -52638,7 +52647,7 @@
       "packagingFee": 0
     },
     "balanceDue": 145,
-    "etaText": "已抵台",
+    "etaText": "已出貨",
     "paymentMethod": "轉帳",
     "contactUrl": "https://example.com/contact",
     "note": "",
@@ -53033,7 +53042,7 @@
     "socialName": "aurora",
     "title": "0611進巨 Mayla",
     "statusBadges": [
-      "已抵台",
+      "已出貨",
       "已付訂金"
     ],
     "productAmount": 5950,
@@ -53046,7 +53055,7 @@
       "packagingFee": 0
     },
     "balanceDue": 255,
-    "etaText": "已抵台",
+    "etaText": "已出貨",
     "paymentMethod": "轉帳",
     "contactUrl": "https://example.com/contact",
     "note": "",
