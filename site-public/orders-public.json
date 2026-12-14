@@ -33224,7 +33224,7 @@
       "已付訂金"
     ],
     "productAmount": 690,
-    "depositPaid": 615,
+    "depositPaid": 690,
     "secondPayment": 110,
     "secondPaymentBreakdown": {
       "domesticShipping": 66,
@@ -33232,7 +33232,7 @@
       "cardFee": 10,
       "packagingFee": 0
     },
-    "balanceDue": 185,
+    "balanceDue": 110,
     "etaText": "已抵台",
     "paymentMethod": "轉帳",
     "contactUrl": "https://example.com/contact",
