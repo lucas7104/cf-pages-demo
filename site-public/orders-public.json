@@ -17830,7 +17830,7 @@
     "socialName": "菊米",
     "title": "1211 鏈鋸人 graniph",
     "statusBadges": [
-      "已抵台",
+      "已出貨",
       "已付訂金"
     ],
     "productAmount": 1665,
@@ -17843,7 +17843,7 @@
       "packagingFee": 0
     },
     "balanceDue": 0,
-    "etaText": "已抵台",
+    "etaText": "已出貨",
     "paymentMethod": "轉帳",
     "contactUrl": "https://example.com/contact",
     "note": "襪子缺貨",
