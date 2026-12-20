@@ -50933,6 +50933,7 @@
     "socialName": "ㅇㅣ",
     "title": "0718進巨 守衛囚徒ver.",
     "statusBadges": [
+      "已出貨",
       "已付訂金"
     ],
     "productAmount": 390,
@@ -50945,7 +50946,7 @@
       "packagingFee": 0
     },
     "balanceDue": 153,
-    "etaText": "待公告",
+    "etaText": "已出貨",
     "paymentMethod": "轉帳",
     "contactUrl": "https://example.com/contact",
     "note": "",
