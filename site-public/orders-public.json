@@ -21889,6 +21889,7 @@
     "socialName": "H",
     "title": "私人委託",
     "statusBadges": [
+      "已抵台",
       "已付訂金"
     ],
     "productAmount": 430,
@@ -21901,7 +21902,7 @@
       "packagingFee": 0
     },
     "balanceDue": 150,
-    "etaText": "待公告",
+    "etaText": "已抵台",
     "paymentMethod": "轉帳",
     "contactUrl": "https://example.com/contact",
     "note": "不含運費",
@@ -37531,7 +37532,7 @@
     "socialName": "H",
     "title": "0323咒術 JUMP情緒立牌再受注",
     "statusBadges": [
-      "已抵台",
+      "已出貨",
       "已付訂金"
     ],
     "productAmount": 450,
@@ -37544,7 +37545,7 @@
       "packagingFee": 0
     },
     "balanceDue": 102,
-    "etaText": "已抵台",
+    "etaText": "已出貨",
     "paymentMethod": "轉帳",
     "contactUrl": "https://example.com/contact",
     "note": "",
@@ -47267,6 +47268,7 @@
     "socialName": "H",
     "title": "0514進巨 冬日散步",
     "statusBadges": [
+      "已出貨",
       "已付訂金"
     ],
     "productAmount": 2675,
@@ -47279,7 +47281,7 @@
       "packagingFee": 0
     },
     "balanceDue": 307,
-    "etaText": "待公告",
+    "etaText": "已出貨",
     "paymentMethod": "轉帳",
     "contactUrl": "https://example.com/contact",
     "note": "",
@@ -53327,6 +53329,7 @@
     "socialName": "H",
     "title": "0901進巨 graniph(討論串)",
     "statusBadges": [
+      "已出貨",
       "已付訂金"
     ],
     "productAmount": 5355,
@@ -53339,7 +53342,7 @@
       "packagingFee": 0
     },
     "balanceDue": 0,
-    "etaText": "待公告",
+    "etaText": "已出貨",
     "paymentMethod": "轉帳",
     "contactUrl": "https://example.com/contact",
     "note": "",
