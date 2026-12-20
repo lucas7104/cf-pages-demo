@@ -52312,7 +52312,7 @@
     "socialName": "しおり／西歐梨",
     "title": "0604進巨 Earth Music聯名",
     "statusBadges": [
-      "已抵台",
+      "已出貨",
       "已付訂金"
     ],
     "productAmount": 4060,
@@ -52325,7 +52325,7 @@
       "packagingFee": 0
     },
     "balanceDue": 273,
-    "etaText": "已抵台",
+    "etaText": "已出貨",
     "paymentMethod": "轉帳",
     "contactUrl": "https://example.com/contact",
     "note": "",
@@ -56539,6 +56539,7 @@
     "socialName": "老了一年級",
     "title": "8月私人委託",
     "statusBadges": [
+      "已抵台",
       "已付訂金"
     ],
     "productAmount": 4255,
@@ -56551,7 +56552,7 @@
       "packagingFee": 0
     },
     "balanceDue": 659,
-    "etaText": "待公告",
+    "etaText": "已抵台",
     "paymentMethod": "轉帳",
     "contactUrl": "https://example.com/contact",
     "note": "",
@@ -56567,7 +56568,9 @@
   {
     "socialName": "西歐梨",
     "title": "8月私人委託",
-    "statusBadges": [],
+    "statusBadges": [
+      "已出貨"
+    ],
     "productAmount": 960,
     "depositPaid": 0,
     "secondPayment": 125,
@@ -56578,7 +56581,7 @@
       "packagingFee": 0
     },
     "balanceDue": 1085,
-    "etaText": "待公告",
+    "etaText": "已出貨",
     "paymentMethod": "未填",
     "contactUrl": "https://example.com/contact",
     "note": "",
@@ -56594,7 +56597,9 @@
   {
     "socialName": "涓",
     "title": "8月私人委託",
-    "statusBadges": [],
+    "statusBadges": [
+      "已抵台"
+    ],
     "productAmount": 960,
     "depositPaid": 0,
     "secondPayment": 126,
@@ -56605,7 +56610,7 @@
       "packagingFee": 0
     },
     "balanceDue": 1086,
-    "etaText": "待公告",
+    "etaText": "已抵台",
     "paymentMethod": "未填",
     "contactUrl": "https://example.com/contact",
     "note": "",
