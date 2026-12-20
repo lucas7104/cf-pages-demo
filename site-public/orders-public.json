@@ -28831,7 +28831,7 @@
     "socialName": "鈺",
     "title": "0207 庫洛魔法使 按摩器",
     "statusBadges": [
-      "已抵台",
+      "已出貨",
       "已付訂金"
     ],
     "productAmount": 480,
@@ -28844,7 +28844,7 @@
       "packagingFee": 0
     },
     "balanceDue": 39,
-    "etaText": "已抵台",
+    "etaText": "已出貨",
     "paymentMethod": "轉帳",
     "contactUrl": "https://example.com/contact",
     "note": "",
@@ -38111,7 +38111,7 @@
     "socialName": "鈺",
     "title": "0323咒術 JUMP情緒立牌再受注",
     "statusBadges": [
-      "已抵台",
+      "已出貨",
       "已付訂金"
     ],
     "productAmount": 450,
@@ -38124,7 +38124,7 @@
       "packagingFee": 0
     },
     "balanceDue": 102,
-    "etaText": "已抵台",
+    "etaText": "已出貨",
     "paymentMethod": "轉帳",
     "contactUrl": "https://example.com/contact",
     "note": "",
@@ -39626,7 +39626,7 @@
     "socialName": "鈺",
     "title": "0325進巨 一起去看海吧",
     "statusBadges": [
-      "已抵台",
+      "已出貨",
       "已付訂金"
     ],
     "productAmount": 955,
@@ -39639,7 +39639,7 @@
       "packagingFee": 0
     },
     "balanceDue": 30,
-    "etaText": "已抵台",
+    "etaText": "已出貨",
     "paymentMethod": "轉帳",
     "contactUrl": "https://example.com/contact",
     "note": "",
