@@ -46954,6 +46954,7 @@
     "socialName": "cu",
     "title": "0504咒術 動畫5週年咖啡廳",
     "statusBadges": [
+      "已抵台",
       "已付訂金"
     ],
     "productAmount": 800,
@@ -46966,7 +46967,7 @@
       "packagingFee": 0
     },
     "balanceDue": 46,
-    "etaText": "待公告",
+    "etaText": "已抵台",
     "paymentMethod": "轉帳",
     "contactUrl": "https://example.com/contact",
     "note": "",
@@ -46985,6 +46986,7 @@
     "socialName": "Saki蒼",
     "title": "0504咒術 動畫5週年咖啡廳",
     "statusBadges": [
+      "已抵台",
       "已付訂金"
     ],
     "productAmount": 400,
@@ -46997,7 +46999,7 @@
       "packagingFee": 0
     },
     "balanceDue": 35,
-    "etaText": "待公告",
+    "etaText": "已抵台",
     "paymentMethod": "轉帳",
     "contactUrl": "https://example.com/contact",
     "note": "",
@@ -47012,6 +47014,7 @@
     "socialName": "芭樂",
     "title": "0504咒術 動畫5週年咖啡廳",
     "statusBadges": [
+      "已抵台",
       "已付訂金"
     ],
     "productAmount": 560,
@@ -47024,7 +47027,7 @@
       "packagingFee": 0
     },
     "balanceDue": 42,
-    "etaText": "待公告",
+    "etaText": "已抵台",
     "paymentMethod": "轉帳",
     "contactUrl": "https://example.com/contact",
     "note": "",
@@ -47043,6 +47046,7 @@
     "socialName": "nako",
     "title": "0504咒術 動畫5週年咖啡廳",
     "statusBadges": [
+      "已抵台",
       "已付訂金"
     ],
     "productAmount": 695,
@@ -47055,7 +47059,7 @@
       "packagingFee": 0
     },
     "balanceDue": 48,
-    "etaText": "待公告",
+    "etaText": "已抵台",
     "paymentMethod": "轉帳",
     "contactUrl": "https://example.com/contact",
     "note": "",
@@ -47074,6 +47078,7 @@
     "socialName": "君",
     "title": "0504咒術 動畫5週年咖啡廳",
     "statusBadges": [
+      "已抵台",
       "已付訂金"
     ],
     "productAmount": 855,
@@ -47086,7 +47091,7 @@
       "packagingFee": 0
     },
     "balanceDue": 55,
-    "etaText": "待公告",
+    "etaText": "已抵台",
     "paymentMethod": "轉帳",
     "contactUrl": "https://example.com/contact",
     "note": "",
@@ -47109,6 +47114,7 @@
     "socialName": "🌧️",
     "title": "0504咒術 動畫5週年咖啡廳",
     "statusBadges": [
+      "已抵台",
       "已付訂金"
     ],
     "productAmount": 855,
@@ -47121,7 +47127,7 @@
       "packagingFee": 0
     },
     "balanceDue": 55,
-    "etaText": "待公告",
+    "etaText": "已抵台",
     "paymentMethod": "轉帳",
     "contactUrl": "https://example.com/contact",
     "note": "",
@@ -47144,6 +47150,7 @@
     "socialName": "lpp_ss",
     "title": "0504咒術 動畫5週年咖啡廳",
     "statusBadges": [
+      "已抵台",
       "已付訂金"
     ],
     "productAmount": 400,
@@ -47156,7 +47163,7 @@
       "packagingFee": 0
     },
     "balanceDue": 35,
-    "etaText": "待公告",
+    "etaText": "已抵台",
     "paymentMethod": "轉帳",
     "contactUrl": "https://example.com/contact",
     "note": "",
@@ -48052,7 +48059,7 @@
     "socialName": "Saki蒼",
     "title": "0601咒術 五週年咖啡廳",
     "statusBadges": [
-      "已抵台",
+      "已出貨",
       "已付訂金"
     ],
     "productAmount": 825,
@@ -48065,7 +48072,7 @@
       "packagingFee": 0
     },
     "balanceDue": 110,
-    "etaText": "已抵台",
+    "etaText": "已出貨",
     "paymentMethod": "轉帳",
     "contactUrl": "https://example.com/contact",
     "note": "",
