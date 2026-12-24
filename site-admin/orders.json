@@ -40072,7 +40072,7 @@
     "socialName": "鬆餅",
     "title": "0323咒術 JUMP情緒立牌再受注",
     "statusBadges": [
-      "已抵台",
+      "已出貨",
       "已付訂金"
     ],
     "productAmount": 1350,
@@ -40085,7 +40085,7 @@
       "packagingFee": 0
     },
     "balanceDue": 140,
-    "etaText": "已抵台",
+    "etaText": "已出貨",
     "paymentMethod": "轉帳",
     "contactUrl": "https://example.com/contact",
     "note": "",
@@ -57298,7 +57298,7 @@
       "packagingFee": 0
     },
     "balanceDue": 28,
-    "etaText": "待公告",
+    "etaText": "部分出貨",
     "paymentMethod": "轉帳",
     "contactUrl": "https://example.com/contact",
     "note": "",
