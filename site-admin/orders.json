@@ -34974,7 +34974,7 @@
     "socialName": "容",
     "title": "0303進巨 Runway",
     "statusBadges": [
-      "已抵台",
+      "已出貨",
       "已付訂金"
     ],
     "productAmount": 1635,
@@ -34987,7 +34987,7 @@
       "packagingFee": 0
     },
     "balanceDue": 72,
-    "etaText": "已抵台",
+    "etaText": "已出貨",
     "paymentMethod": "轉帳",
     "contactUrl": "https://example.com/contact",
     "note": "",
@@ -54133,6 +54133,7 @@
     "socialName": "容",
     "title": "0718進巨 守衛囚徒ver.",
     "statusBadges": [
+      "已出貨",
       "已付訂金"
     ],
     "productAmount": 710,
@@ -54145,7 +54146,7 @@
       "packagingFee": 0
     },
     "balanceDue": 152,
-    "etaText": "待公告",
+    "etaText": "已出貨",
     "paymentMethod": "轉帳",
     "contactUrl": "https://example.com/contact",
     "note": "",
