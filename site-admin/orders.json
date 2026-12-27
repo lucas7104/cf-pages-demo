@@ -7329,7 +7329,7 @@
     "socialName": "챠우뚱이",
     "title": "1107 鏈鋸人 PochiMart",
     "statusBadges": [
-      "已抵台",
+      "已出貨",
       "已付訂金"
     ],
     "productAmount": 680,
@@ -7342,7 +7342,7 @@
       "packagingFee": 0
     },
     "balanceDue": 139,
-    "etaText": "已抵台",
+    "etaText": "已出貨",
     "paymentMethod": "轉帳",
     "contactUrl": "https://example.com/contact",
     "note": "10月生日優惠券 $20",
@@ -52291,7 +52291,7 @@
     "socialName": "차우뚱이",
     "title": "0604進巨 Earth Music聯名",
     "statusBadges": [
-      "已抵台",
+      "已出貨",
       "已付訂金"
     ],
     "productAmount": 1975,
@@ -52304,7 +52304,7 @@
       "packagingFee": 0
     },
     "balanceDue": 203,
-    "etaText": "已抵台",
+    "etaText": "已出貨",
     "paymentMethod": "轉帳",
     "contactUrl": "https://example.com/contact",
     "note": "要跟1107 鏈鋸人 PochiMart一起出",
