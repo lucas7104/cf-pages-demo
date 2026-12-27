@@ -45558,7 +45558,7 @@
     "socialName": "Hoh",
     "title": "0423進巨 TAPIOCA-2",
     "statusBadges": [
-      "已抵台",
+      "已出貨",
       "已付訂金"
     ],
     "productAmount": 530,
@@ -45571,7 +45571,7 @@
       "packagingFee": 0
     },
     "balanceDue": 19,
-    "etaText": "已抵台",
+    "etaText": "已出貨",
     "paymentMethod": "轉帳",
     "contactUrl": "https://example.com/contact",
     "note": "",
@@ -53376,6 +53376,7 @@
     "socialName": "Han",
     "title": "0901進巨 graniph(討論串)",
     "statusBadges": [
+      "已出貨",
       "已付訂金"
     ],
     "productAmount": 3145,
@@ -53388,7 +53389,7 @@
       "packagingFee": 0
     },
     "balanceDue": 0,
-    "etaText": "待公告",
+    "etaText": "已出貨",
     "paymentMethod": "轉帳",
     "contactUrl": "https://example.com/contact",
     "note": "",
@@ -54682,7 +54683,7 @@
     "socialName": "Han",
     "title": "私人委託",
     "statusBadges": [
-      "已抵台"
+      "已出貨"
     ],
     "productAmount": 745,
     "depositPaid": 0,
@@ -54694,7 +54695,7 @@
       "packagingFee": 0
     },
     "balanceDue": 1025,
-    "etaText": "已抵台",
+    "etaText": "已出貨",
     "paymentMethod": "未填",
     "contactUrl": "https://example.com/contact",
     "note": "CHIIKAWA-4592973",
