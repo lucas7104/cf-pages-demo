@@ -31788,7 +31788,9 @@
   {
     "socialName": "Leila",
     "title": "0226鬼滅 明治村",
-    "statusBadges": [],
+    "statusBadges": [
+      "已抵台"
+    ],
     "productAmount": 450,
     "depositPaid": 0,
     "secondPayment": 19,
@@ -31799,7 +31801,7 @@
       "packagingFee": 0
     },
     "balanceDue": 469,
-    "etaText": "待公告",
+    "etaText": "已抵台",
     "paymentMethod": "未填",
     "contactUrl": "https://example.com/contact",
     "note": "",
@@ -31813,7 +31815,9 @@
   {
     "socialName": "承",
     "title": "0226鬼滅 明治村",
-    "statusBadges": [],
+    "statusBadges": [
+      "已抵台"
+    ],
     "productAmount": 450,
     "depositPaid": 0,
     "secondPayment": 19,
@@ -31824,7 +31828,7 @@
       "packagingFee": 0
     },
     "balanceDue": 469,
-    "etaText": "待公告",
+    "etaText": "已抵台",
     "paymentMethod": "未填",
     "contactUrl": "https://example.com/contact",
     "note": "",
@@ -31839,6 +31843,7 @@
     "socialName": "Saki蒼",
     "title": "0226鬼滅 明治村",
     "statusBadges": [
+      "已出貨",
       "已付訂金"
     ],
     "productAmount": 1850,
@@ -31851,7 +31856,7 @@
       "packagingFee": 0
     },
     "balanceDue": 68,
-    "etaText": "待公告",
+    "etaText": "已出貨",
     "paymentMethod": "轉帳",
     "contactUrl": "https://example.com/contact",
     "note": "",
@@ -31870,6 +31875,7 @@
     "socialName": "K66",
     "title": "0226鬼滅 明治村",
     "statusBadges": [
+      "已抵台",
       "已付訂金"
     ],
     "productAmount": 925,
@@ -31882,7 +31888,7 @@
       "packagingFee": 0
     },
     "balanceDue": 36,
-    "etaText": "待公告",
+    "etaText": "已抵台",
     "paymentMethod": "轉帳",
     "contactUrl": "https://example.com/contact",
     "note": "",
@@ -42117,7 +42123,7 @@
     "socialName": "Saki蒼",
     "title": "0404咒術 娃衣&抬頭娃",
     "statusBadges": [
-      "已抵台",
+      "已出貨",
       "已付訂金"
     ],
     "productAmount": 1450,
@@ -42130,7 +42136,7 @@
       "packagingFee": 0
     },
     "balanceDue": 204,
-    "etaText": "已抵台",
+    "etaText": "已出貨",
     "paymentMethod": "轉帳",
     "contactUrl": "https://example.com/contact",
     "note": "",
