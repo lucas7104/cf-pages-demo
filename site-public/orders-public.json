@@ -37962,7 +37962,7 @@
     "socialName": "hht",
     "title": "0323咒術 JUMP情緒立牌再受注",
     "statusBadges": [
-      "已抵台",
+      "已出貨",
       "已付訂金"
     ],
     "productAmount": 450,
@@ -37975,7 +37975,7 @@
       "packagingFee": 0
     },
     "balanceDue": 102,
-    "etaText": "已抵台",
+    "etaText": "已出貨",
     "paymentMethod": "轉帳",
     "contactUrl": "https://example.com/contact",
     "note": "",
@@ -41334,10 +41334,10 @@
     ]
   },
   {
-    "socialName": "htt",
+    "socialName": "hht",
     "title": "0330Jump Festa 2026獨家商品",
     "statusBadges": [
-      "已抵台",
+      "已出貨",
       "已付訂金"
     ],
     "productAmount": 370,
@@ -41350,7 +41350,7 @@
       "packagingFee": 0
     },
     "balanceDue": 69,
-    "etaText": "已抵台",
+    "etaText": "已出貨",
     "paymentMethod": "轉帳",
     "contactUrl": "https://example.com/contact",
     "note": "",
