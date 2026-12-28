@@ -41211,7 +41211,7 @@
     "socialName": "Saki蒼",
     "title": "0330Jump Festa 2026獨家商品",
     "statusBadges": [
-      "已抵台",
+      "已出貨",
       "已付訂金"
     ],
     "productAmount": 955,
@@ -41224,7 +41224,7 @@
       "packagingFee": 0
     },
     "balanceDue": 55,
-    "etaText": "已抵台",
+    "etaText": "已出貨",
     "paymentMethod": "轉帳",
     "contactUrl": "https://example.com/contact",
     "note": "",
@@ -42117,6 +42117,7 @@
     "socialName": "Saki蒼",
     "title": "0404咒術 娃衣&抬頭娃",
     "statusBadges": [
+      "已抵台",
       "已付訂金"
     ],
     "productAmount": 1450,
@@ -42129,7 +42130,7 @@
       "packagingFee": 0
     },
     "balanceDue": 204,
-    "etaText": "待公告",
+    "etaText": "已抵台",
     "paymentMethod": "轉帳",
     "contactUrl": "https://example.com/contact",
     "note": "",
@@ -42144,6 +42145,7 @@
     "socialName": "芭樂",
     "title": "0404咒術 娃衣&抬頭娃",
     "statusBadges": [
+      "已抵台",
       "已付訂金"
     ],
     "productAmount": 960,
@@ -42156,7 +42158,7 @@
       "packagingFee": 0
     },
     "balanceDue": 134,
-    "etaText": "待公告",
+    "etaText": "已抵台",
     "paymentMethod": "轉帳",
     "contactUrl": "https://example.com/contact",
     "note": "",
@@ -42171,6 +42173,7 @@
     "socialName": "君",
     "title": "0404咒術 娃衣&抬頭娃",
     "statusBadges": [
+      "已抵台",
       "已付訂金"
     ],
     "productAmount": 960,
@@ -42183,7 +42186,7 @@
       "packagingFee": 0
     },
     "balanceDue": 133,
-    "etaText": "待公告",
+    "etaText": "已抵台",
     "paymentMethod": "轉帳",
     "contactUrl": "https://example.com/contact",
     "note": "",
