@@ -30198,7 +30198,7 @@
     "socialName": "Jhan",
     "title": "0202我英 一番賞",
     "statusBadges": [
-      "已抵台",
+      "已出貨",
       "已付訂金"
     ],
     "productAmount": 1000,
@@ -30211,7 +30211,7 @@
       "packagingFee": 0
     },
     "balanceDue": 319,
-    "etaText": "已抵台",
+    "etaText": "已出貨",
     "paymentMethod": "轉帳",
     "contactUrl": "https://example.com/contact",
     "note": "",
@@ -39984,7 +39984,7 @@
     "socialName": "Jhan",
     "title": "0323咒術 JUMP情緒立牌再受注",
     "statusBadges": [
-      "已抵台",
+      "已出貨",
       "已付訂金"
     ],
     "productAmount": 450,
@@ -39997,7 +39997,7 @@
       "packagingFee": 0
     },
     "balanceDue": 102,
-    "etaText": "已抵台",
+    "etaText": "已出貨",
     "paymentMethod": "轉帳",
     "contactUrl": "https://example.com/contact",
     "note": "",
@@ -50964,7 +50964,7 @@
     "socialName": "Jhan",
     "title": "0601咒術 五週年咖啡廳",
     "statusBadges": [
-      "已抵台",
+      "已出貨",
       "已付訂金"
     ],
     "productAmount": 645,
@@ -50977,7 +50977,7 @@
       "packagingFee": 0
     },
     "balanceDue": 64,
-    "etaText": "已抵台",
+    "etaText": "已出貨",
     "paymentMethod": "轉帳",
     "contactUrl": "https://example.com/contact",
     "note": "",
