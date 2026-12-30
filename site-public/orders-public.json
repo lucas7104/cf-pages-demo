@@ -45659,7 +45659,7 @@
     "socialName": "RY",
     "title": "0423進巨 TAPIOCA-2",
     "statusBadges": [
-      "已抵台",
+      "已出貨",
       "已付訂金"
     ],
     "productAmount": 1850,
@@ -45672,7 +45672,7 @@
       "packagingFee": 0
     },
     "balanceDue": 77,
-    "etaText": "已抵台",
+    "etaText": "已出貨",
     "paymentMethod": "無卡",
     "contactUrl": "https://example.com/contact",
     "note": "",
