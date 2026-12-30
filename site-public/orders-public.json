@@ -42471,19 +42471,20 @@
     "socialName": "TYT",
     "title": "0405哈利波特 娃衣",
     "statusBadges": [
+      "已抵台",
       "已付訂金"
     ],
     "productAmount": 800,
     "depositPaid": 800,
-    "secondPayment": 0,
+    "secondPayment": 22,
     "secondPaymentBreakdown": {
       "domesticShipping": 0,
-      "internationalShipping": 0,
-      "cardFee": 0,
+      "internationalShipping": 10,
+      "cardFee": 12,
       "packagingFee": 0
     },
-    "balanceDue": 0,
-    "etaText": "待公告",
+    "balanceDue": 22,
+    "etaText": "已抵台",
     "paymentMethod": "轉帳",
     "contactUrl": "https://example.com/contact",
     "note": "",
@@ -42502,19 +42503,20 @@
     "socialName": "ゲンーガ",
     "title": "0405哈利波特 娃衣",
     "statusBadges": [
+      "已抵台",
       "已付訂金"
     ],
     "productAmount": 1200,
     "depositPaid": 1200,
-    "secondPayment": 0,
+    "secondPayment": 33,
     "secondPaymentBreakdown": {
       "domesticShipping": 0,
-      "internationalShipping": 0,
-      "cardFee": 0,
+      "internationalShipping": 15,
+      "cardFee": 18,
       "packagingFee": 0
     },
-    "balanceDue": 0,
-    "etaText": "待公告",
+    "balanceDue": 33,
+    "etaText": "已抵台",
     "paymentMethod": "轉帳",
     "contactUrl": "https://example.com/contact",
     "note": "",
@@ -42537,19 +42539,20 @@
     "socialName": "Feiiii",
     "title": "0405哈利波特 娃衣",
     "statusBadges": [
+      "已抵台",
       "已付訂金"
     ],
     "productAmount": 1200,
     "depositPaid": 1200,
-    "secondPayment": 0,
+    "secondPayment": 33,
     "secondPaymentBreakdown": {
       "domesticShipping": 0,
-      "internationalShipping": 0,
-      "cardFee": 0,
+      "internationalShipping": 15,
+      "cardFee": 18,
       "packagingFee": 0
     },
-    "balanceDue": 0,
-    "etaText": "待公告",
+    "balanceDue": 33,
+    "etaText": "已抵台",
     "paymentMethod": "轉帳",
     "contactUrl": "https://example.com/contact",
     "note": "",
