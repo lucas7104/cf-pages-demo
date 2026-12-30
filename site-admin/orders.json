@@ -36014,6 +36014,7 @@
     "socialName": "蘋果麵包",
     "title": "0308鬼滅 貓貓公仔",
     "statusBadges": [
+      "已出貨",
       "已付訂金"
     ],
     "productAmount": 2695,
@@ -36026,7 +36027,7 @@
       "packagingFee": 0
     },
     "balanceDue": 269,
-    "etaText": "待公告",
+    "etaText": "已出貨",
     "paymentMethod": "轉帳",
     "contactUrl": "https://example.com/contact",
     "note": "",
@@ -38102,7 +38103,7 @@
     "socialName": "蘋果麵包",
     "title": "0317咒術 雨ver.",
     "statusBadges": [
-      "已抵台",
+      "已出貨",
       "已付訂金"
     ],
     "productAmount": 465,
@@ -38115,7 +38116,7 @@
       "packagingFee": 0
     },
     "balanceDue": 36,
-    "etaText": "已抵台",
+    "etaText": "已出貨",
     "paymentMethod": "轉帳",
     "contactUrl": "https://example.com/contact",
     "note": "",
@@ -40714,7 +40715,7 @@
     "socialName": "蘋果麵包",
     "title": "0323咒術 JUMP情緒立牌再受注",
     "statusBadges": [
-      "已抵台",
+      "已出貨",
       "已付訂金"
     ],
     "productAmount": 450,
@@ -40727,7 +40728,7 @@
       "packagingFee": 0
     },
     "balanceDue": 102,
-    "etaText": "已抵台",
+    "etaText": "已出貨",
     "paymentMethod": "轉帳",
     "contactUrl": "https://example.com/contact",
     "note": "",
@@ -57340,7 +57341,6 @@
     "socialName": "Eggbao",
     "title": "0901進巨 graniph(討論串)",
     "statusBadges": [
-      "已出貨",
       "已付訂金"
     ],
     "productAmount": 5455,
@@ -57353,7 +57353,7 @@
       "packagingFee": 0
     },
     "balanceDue": 0,
-    "etaText": "已出貨",
+    "etaText": "部分出貨",
     "paymentMethod": "轉帳",
     "contactUrl": "https://example.com/contact",
     "note": "",
