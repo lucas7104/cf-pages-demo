@@ -52505,7 +52505,7 @@
     "socialName": "莎拉拉",
     "title": "0604進巨 Earth Music聯名",
     "statusBadges": [
-      "已抵台",
+      "已出貨",
       "已付訂金"
     ],
     "productAmount": 2990,
@@ -52518,7 +52518,7 @@
       "packagingFee": 0
     },
     "balanceDue": 93,
-    "etaText": "已抵台",
+    "etaText": "已出貨",
     "paymentMethod": "轉帳",
     "contactUrl": "https://example.com/contact",
     "note": "",
@@ -56873,6 +56873,7 @@
     "socialName": "EL",
     "title": "0901進巨 graniph(討論串)",
     "statusBadges": [
+      "已出貨",
       "已付訂金"
     ],
     "productAmount": 1940,
@@ -56885,7 +56886,7 @@
       "packagingFee": 0
     },
     "balanceDue": 0,
-    "etaText": "待公告",
+    "etaText": "已出貨",
     "paymentMethod": "轉帳",
     "contactUrl": "https://example.com/contact",
     "note": "",
