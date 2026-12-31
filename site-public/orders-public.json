@@ -28324,7 +28324,7 @@
     "socialName": "小吳",
     "title": "0202我英 一番賞",
     "statusBadges": [
-      "已抵台",
+      "已出貨",
       "已付訂金"
     ],
     "productAmount": 2000,
@@ -28337,7 +28337,7 @@
       "packagingFee": 0
     },
     "balanceDue": 252,
-    "etaText": "已抵台",
+    "etaText": "已出貨",
     "paymentMethod": "轉帳",
     "contactUrl": "https://example.com/contact",
     "note": "",
@@ -54187,6 +54187,7 @@
     "socialName": "莎拉拉",
     "title": "0901進巨 graniph(討論串)",
     "statusBadges": [
+      "已出貨",
       "已付訂金"
     ],
     "productAmount": 2455,
@@ -54199,7 +54200,7 @@
       "packagingFee": 0
     },
     "balanceDue": 133,
-    "etaText": "待公告",
+    "etaText": "已出貨",
     "paymentMethod": "轉帳",
     "contactUrl": "https://example.com/contact",
     "note": "",
