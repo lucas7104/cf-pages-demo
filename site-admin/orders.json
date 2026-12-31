@@ -38265,7 +38265,7 @@
     "socialName": "破產的人",
     "title": "0317咒術 雨ver.",
     "statusBadges": [
-      "已抵台",
+      "已出貨",
       "已付訂金"
     ],
     "productAmount": 625,
@@ -38278,7 +38278,7 @@
       "packagingFee": 0
     },
     "balanceDue": 47,
-    "etaText": "已抵台",
+    "etaText": "已出貨",
     "paymentMethod": "轉帳",
     "contactUrl": "https://example.com/contact",
     "note": "",
@@ -51451,7 +51451,7 @@
     "socialName": "破產的人",
     "title": "0601咒術 五週年咖啡廳",
     "statusBadges": [
-      "已抵台",
+      "已出貨",
       "已付訂金"
     ],
     "productAmount": 480,
@@ -51464,7 +51464,7 @@
       "packagingFee": 0
     },
     "balanceDue": 81,
-    "etaText": "已抵台",
+    "etaText": "已出貨",
     "paymentMethod": "轉帳",
     "contactUrl": "https://example.com/contact",
     "note": "",
