@@ -29031,6 +29031,7 @@
     "socialName": "高八毛",
     "title": "0131咒術 疾走奔跑",
     "statusBadges": [
+      "已抵台",
       "已付訂金"
     ],
     "productAmount": 2040,
@@ -29043,7 +29044,7 @@
       "packagingFee": 0
     },
     "balanceDue": 136,
-    "etaText": "待公告",
+    "etaText": "已抵台",
     "paymentMethod": "轉帳",
     "contactUrl": "https://example.com/contact",
     "note": "",
@@ -29076,6 +29077,7 @@
     "socialName": "彤",
     "title": "0131咒術 疾走奔跑",
     "statusBadges": [
+      "已出貨",
       "已付訂金"
     ],
     "productAmount": 110,
@@ -29088,7 +29090,7 @@
       "packagingFee": 0
     },
     "balanceDue": 59,
-    "etaText": "待公告",
+    "etaText": "已出貨",
     "paymentMethod": "轉帳",
     "contactUrl": "https://example.com/contact",
     "note": "",
@@ -29105,6 +29107,7 @@
     "socialName": "淺",
     "title": "0131咒術 疾走奔跑",
     "statusBadges": [
+      "已抵台",
       "已付訂金"
     ],
     "productAmount": 660,
@@ -29117,7 +29120,7 @@
       "packagingFee": 0
     },
     "balanceDue": 75,
-    "etaText": "待公告",
+    "etaText": "已抵台",
     "paymentMethod": "轉帳",
     "contactUrl": "https://example.com/contact",
     "note": "",
