@@ -51022,7 +51022,9 @@
   {
     "socialName": "Ally",
     "title": "0731進巨 溫泉大分縣",
-    "statusBadges": [],
+    "statusBadges": [
+      "已抵台"
+    ],
     "productAmount": 560,
     "depositPaid": 0,
     "secondPayment": 22,
@@ -51033,7 +51035,7 @@
       "packagingFee": 0
     },
     "balanceDue": 582,
-    "etaText": "待公告",
+    "etaText": "已抵台",
     "paymentMethod": "未填",
     "contactUrl": "https://example.com/contact",
     "note": "",
@@ -51052,6 +51054,7 @@
     "socialName": "佩佩",
     "title": "0731進巨 溫泉大分縣",
     "statusBadges": [
+      "已抵台",
       "已付訂金"
     ],
     "productAmount": 450,
@@ -51064,7 +51067,7 @@
       "packagingFee": 0
     },
     "balanceDue": 20,
-    "etaText": "待公告",
+    "etaText": "已抵台",
     "paymentMethod": "轉帳",
     "contactUrl": "https://example.com/contact",
     "note": "",
@@ -51079,6 +51082,7 @@
     "socialName": "Qianti",
     "title": "0731進巨 溫泉大分縣",
     "statusBadges": [
+      "已抵台",
       "已付訂金"
     ],
     "productAmount": 450,
@@ -51091,7 +51095,7 @@
       "packagingFee": 0
     },
     "balanceDue": 20,
-    "etaText": "待公告",
+    "etaText": "已抵台",
     "paymentMethod": "轉帳",
     "contactUrl": "https://example.com/contact",
     "note": "",
