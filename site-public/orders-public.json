@@ -42041,6 +42041,7 @@
     "socialName": "PP",
     "title": "私人委託",
     "statusBadges": [
+      "已出貨",
       "已付訂金"
     ],
     "productAmount": 1010,
@@ -42053,7 +42054,7 @@
       "packagingFee": 0
     },
     "balanceDue": 182,
-    "etaText": "待公告",
+    "etaText": "已出貨",
     "paymentMethod": "轉帳",
     "contactUrl": "https://example.com/contact",
     "note": "運費550",
@@ -42072,6 +42073,7 @@
     "socialName": "季",
     "title": "私人委託",
     "statusBadges": [
+      "已抵台",
       "已付訂金"
     ],
     "productAmount": 3445,
@@ -42084,7 +42086,7 @@
       "packagingFee": 0
     },
     "balanceDue": 297,
-    "etaText": "待公告",
+    "etaText": "已抵台",
     "paymentMethod": "轉帳",
     "contactUrl": "https://example.com/contact",
     "note": "運費880",
